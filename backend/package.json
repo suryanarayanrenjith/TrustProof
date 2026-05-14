@@ -1,0 +1,31 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js && node --check contractClient.js",
+    "test": "npm run check"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20",
+    "npm": ">=10"
+  },
+  "overrides": {
+    "@stellar/stellar-sdk": {
+      "axios": "1.15.2"
+    }
+  },
+  "dependencies": {
+    "@google/genai": "^1.51.0",
+    "@stellar/stellar-sdk": "^15.0.1",
+    "better-sqlite3": "^12.9.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
